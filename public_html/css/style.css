@@ -1,0 +1,138 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Inter:ital,opsz@0,14..32;1,14..32&family=Lato&family=Oswald:wght@200..700&family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap');
+
+/*font-family: "Urbanist", sans-serif;*/
+
+html{
+    font-size: 16px; /*1rem*/
+}
+
+body{
+    font-family: "Urbanist", serif;
+    color:#000;
+}
+
+h1,h2,h3,h4,h5,h6,
+.h1,.h2,.h3,.h4,.h5,.h6{
+    font-weight:700;
+}
+.fs-18{
+    font-size:18px;
+    line-height:30px;
+}
+.bg-black{
+    background-color:#000;
+}
+
+.section-title{
+    font-size:45px;
+    line-height:50px;
+}
+
+img{
+    max-width: 100%;
+}
+header .navbar-brand{
+    max-width:180px;
+}
+
+header .navbar-toggler{
+    border:1px solid #000;
+    box-shadow:none !important;
+}
+header .navbar-toogler span{
+    width:30px;
+    height:3px;
+    margin-bottom: 5px;
+    background-color:#000;
+    display:block;
+}
+header .navbar-nav .nav-link{
+    border-bottom: 1px solid #000;
+    color:#000;
+    font-size:14px;
+    line-height:16.8px;
+    letter-spacing: 9%;
+}
+
+header .navbar-nav .nav-link.active,
+header .navbar-nav .nav-link:hover{
+    background:#000;
+    color:#fff;
+    border-bottom:1px solid #fff;
+}
+
+.hero{
+    background-position:top right;
+    background-size:cover;
+    background-repeat:no-repeat;
+    padding:241px 0;
+}
+.hero .row{
+    /*min-height: calc(100vh - 56px);*/
+}
+.hero .hero-title{
+    font-size: 60px;
+    line-height:65px;
+    padding:20px;
+    background-color: rgba(0,0,0,0.5);
+}
+
+.services .service-item{
+    padding:45px 30px;
+}
+.services .service-item .service-item-icon{
+    width:68px;
+    height:68px;
+    font-size:35px;
+    line-height:68px;
+}
+.services .service-item .service-item-title{
+    font-size:30px;
+    line-height:1;
+}
+.achivements{
+    background-size:cover;
+    background-repeat:no-repeat;
+    background-position:center center;
+}
+achivements .achivement-item .achivement-item-number{
+    font-size:50px;
+    line-height:55px;
+    font-weight:700;
+}
+.products .product-item .product-item-image img{
+    display:block;
+    width:100%;
+}
+.products .product-item .product-title{
+    font-size:18px;
+    line-height:20px;
+}
+.products .product-item .product-item-image p{
+    display:none;
+}
+.products .product-item:hover .product-item-image p{
+    display:block;
+}
+.contact .contact-form .form-control{
+    border-radius:0;
+    border:1px solid rgb(217,217,217);
+    line-height:55px;
+}
+.contact .contact-data .contact-data-icon{
+    font-size:20px;
+}
+.contact .contact-data .contact-data-text{
+    color:#000;
+    text-decoration:none;
+}
+footer .social .social-icon{
+    color:#fff;
+    text-decoration: none;
+    font-size:30px;
+    margin:0 5px;
+    transition:0.5s linear;
+}
+footer .social .social-icon:hover{
+    transform:rotate(360deg);
+}
